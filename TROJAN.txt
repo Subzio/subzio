@@ -1,4 +1,6 @@
-# 2026-12-07 03:25:59 (47 current keys)
+# 2026-12-07 15:12:17 (40 current keys)
+trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@static.24ip.me:443?type=tcp&security=tls&fp=firefox&sni=static.24ip.me&alpn=h2,http/1.1#%F0%9F%87%B1%F0%9F%87%BB%20%5BTR%5D%20%D0%9B%D0%B0%D1%82%D0%B2%D0%B8%D1%8F%20%236634%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+trojan://zhs000666@104.17.187.57:443?host=666-4sd.pages.dev&path=/%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?alpn=http%2F1.1&fp=firefox&security=tls&sni=fr.pipewer.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%5BTR%5D%20%D0%A1%D0%A8%D0%90%20%232772%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top#%F0%9F%87%B8%F0%9F%87%AC%20%5BTR%5D%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%231238%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=firefox&sni=t21.emnode.top#%F0%9F%87%BF%F0%9F%87%A6%20%5BTR%5D%20%D0%AE%D0%90%D0%A0%20%23708%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
@@ -37,13 +39,4 @@ trojan://7GQ1You5cQ6AYeBtpccRLBtaRunz7WtK@185.86.145.134:2222?security=tls&sni=v
 trojan://loFIxnzejQ@ru-1.krugvpn.me:443?alpn=h2&headerType=&insecure=0&security=tls&sni=n1.krugvpn.me&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Roubaix%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://loFIxnzejQ@ru-1.krugvpn.me:443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=android#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Roubaix%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://loFIxnzejQ@ru-1.krugvpn.me:8443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Roubaix%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://loFIxnzejQ@ru-1.krugvpn.me:443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=ios#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2053?security=tls&alpn=h2&insecure=0&headerType=&fp=ios&type=tcp&allowInsecure=0&sni=n1.krugvpn.me#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2053?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2095?alpn=h2&headerType=&insecure=0&security=tls&sni=n1.krugvpn.me&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B%2ACIDR%5D
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2095?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=edge#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B%2ACIDR%5D
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2097?security=tls&alpn=h2&insecure=0&headerType=&fp=ios&type=tcp&allowInsecure=0&sni=n1.krugvpn.me#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2097?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
-trojan://e4ef5c9e-f4b1-4cc8-9389-1ae324700b25@sopor-gpbs.amirkhanir20.workers.dev:443?path=%2Fstream%2FDEVCOP%2F1ae324700b25%3Fed%3D2048&security=tls&insecure=0&host=sopor-gpbs.amirkhanir20.workers.dev&fp=ios&type=ws&allowInsecure=0&sni=sopor-gpbs.amirkhanir20.workers.dev#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D
-trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&fp=chrome&type=ws&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 
