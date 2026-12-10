@@ -1,8 +1,15 @@
-# 2026-12-09 20:50:09 (56 current keys)
+# 2026-12-10 10:21:57 (48 current keys)
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%E9%98%BF%E8%81%94%E9%85%8B_121008002%20t.me%2Frjsxrd
 hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@78.159.250.204:8444?sni=o1.origincache.net&fp=firefox&alpn=h3#LTE/5G Все операторы 🇪🇺%20t.me%2Frjsxrd
+hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@151.236.114.252:8444?sni=o3.origincache.net&fp=firefox&alpn=h3#LTE/5G Все операторы 🇪🇺%20t.me%2Frjsxrd
+hysteria2://vpn_8347589144_51_41073278@95.85.229.144:8444?sni=cf.ymni.org&fp=firefox#%F0%9F%87%B8%F0%9F%87%B0%20%5BHY%5D%20%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D0%BA%D0%B8%D1%8F%20%238167%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+hysteria2://vpn_8347589144_51_41073278@pl-1.ymni.org:8444?alpn=h3&fp=chrome&sni=cf.ymni.org#%F0%9F%87%BA%F0%9F%87%B8%20%5BHY%5D%20%D0%A1%D0%A8%D0%90%20%238169%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+hysteria2://vpn_8347589144_51_41073278@64.188.83.71:8444?sni=cf.ymni.org&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20%5BHY%5D%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%238164%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+hysteria2://vpn_8347589144_51_41073278@95.85.229.144:8444?sni=cf.ymni.org&fp=firefox&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
+hysteria2://8bbd1025-182e-4aa5-a745-6b8911ed4394@89.125.100.15:443?sni=nl.olympicvpn.online&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:443?sni=status.kwaratskhelia.top&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Groningen%20%7C%20%5BBL%5D
 hy2://0456b119-77f5-4262-9220-a4ce928de66a@sin1.nihaoschool.space:443?sni=sin1.nihaoschool.space#%F0%9F%87%B2%F0%9F%87%BE%20%5BHY%5D%20%D0%9C%D0%B0%D0%BB%D0%B0%D0%B9%D0%B7%D0%B8%D1%8F%20%23164%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?alpn=h3&fp=firefox&sni=img.chesslore.wiki#%F0%9F%87%B5%F0%9F%87%B0%20%5BHY%5D%20%D0%9F%D0%B0%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20%236908%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@151.236.114.252:8444?sni=o3.origincache.net&fp=firefox&alpn=h3#LTE/5G Все операторы 🇪🇺%20t.me%2Frjsxrd
 hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@2.26.96.162:443?sni=nl.alderfield.apruxdomain.xyz&fp=firefox#%F0%9F%87%A6%F0%9F%87%BF%20%5BHY%5D%20%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%20%236903%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 hysteria2://6bedf6eb-a878-4de9-9f83-4124eb3e5198@153.76.190.9:8443/?hop_interval=10&sni=speedtestmark.com#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%2C%20Prague%20%7C%20%5BBL%5D
 hysteria2://KeEPe6sQMHPMhcquOfu2x0nDArSinU2N@31.76.21.209:443?sni=pine60.gazette.help&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
@@ -26,7 +33,6 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22
 hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@37.18.14.174:8444?sni=o2.origincache.net&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20CDN%20t.me%2Frjsxrd
 hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@37.18.14.174:8444?sni=o2.origincache.net&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20CDN%20t.me%2Frjsxrd
 hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@37.18.14.174:8444?sni=o2.origincache.net#%F0%9F%87%A7%F0%9F%87%AA%20%5BHY%5D%20%D0%91%D0%B5%D0%BB%D1%8C%D0%B3%D0%B8%D1%8F%20%232395%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%E9%98%BF%E8%81%94%E9%85%8B_120814003%20t.me%2Frjsxrd
 hysteria2://bf4a73fb-a07f-4e76-9d60-254347aebea1@201.58.184.209:443?sni=de.alderfield.apruxdomain.xyz&alpn=h3#%F0%9F%87%B7%F0%9F%87%B4%20%5BHY%5D%20%D0%A0%D1%83%D0%BC%D1%8B%D0%BD%D0%B8%D1%8F%20%23390%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.171:443?sni=media.embrofree.org#%F0%9F%87%AE%F0%9F%87%B9%20%5BHY%5D%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%236145%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 hysteria2://ff664ac3-e1e8-4d3a-aa47-b76b89a1930e@tk-006.xiaoxiaobujidao.xyz:443?sni=tk-006.xiaoxiaobujidao.xyz#%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%20%282%29%20t.me%2Frjsxrd
@@ -41,18 +47,4 @@ hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@
 hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443/?sni=hy2.u-xo.ru#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B%2ACIDR%5D%20t.me%2Frjsxrd
 hysteria2://ed27e986-9002-4e0a-aa2a-4e278afa4ebc@84.32.54.215:443?sni=hy-us-102-154.w-mebel.pro#%F0%9F%87%AB%F0%9F%87%AE%20%5BHY%5D%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%239853%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@135.126.63.155:443?sni=berlin.stopurban.ru#%F0%9F%87%B8%F0%9F%87%AC%20%5BHY%5D%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%239944%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://61fcd9f4-bc75-433c-9539-e2e81fde7544@72.56.14.129:443?sni=fast62.screw.page#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20t.me%2Frjsxrd
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi#%F0%9F%87%A8%F0%9F%87%A6%20%5BHY%5D%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0%20%235427%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi-reserv.alderfield.apruxdomain.xyz:443?sni=fi-reserv.alderfield.apruxdomain.xyz&security=tls#%F0%9F%87%A8%F0%9F%87%B4%20%5BHY%5D%20%D0%9A%D0%BE%D0%BB%D1%83%D0%BC%D0%B1%D0%B8%D1%8F%20%23132%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE_%E8%8A%AC%E5%85%B0%20%283%29%20t.me%2Frjsxrd
-hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru&alpn=h3#%F0%9F%87%B0%F0%9F%87%AC%20%5BHY%5D%20%D0%9A%D0%B8%D1%80%D0%B3%D0%B8%D0%B7%D0%B8%D1%8F%20%237858%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://c7124b1a-1ca6-4086-8d1b-ba777674e59a@outh.yandex-cloud.org:54183/?sni=outh.yandex-cloud.org#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-hysteria2://wPMiqgUJ4n@45.144.176.9:4443?security=tls&alpn=h3&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi&alpn=h3#%F0%9F%87%B0%F0%9F%87%AC%20%5BHY%5D%20%D0%9A%D0%B8%D1%80%D0%B3%D0%B8%D0%B7%D0%B8%D1%8F%20%235877%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://WFcdgINQpD@45.144.176.9:4443?fp=firefox#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D
-hysteria2://WFcdgINQpD@45.144.176.9:4443?fp=firefox&alpn=h3#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D
-hysteria2://8a066c14-7696-490c-b6a4-c4193f82f70f@84.23.52.100:443?security=tls&sni=84-23-52-100.sslip.io&alpn=h3&fp=firefox#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B%2ACIDR%5D%20VK
-hysteria2://wPMiqgUJ4n@45.144.176.9:4443?fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-hysteria2://u963PgUQRn@45.144.176.9:4443?security=tls&alpn=h3&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%5B%2ACIDR%5D
 
