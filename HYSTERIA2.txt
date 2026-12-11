@@ -1,5 +1,15 @@
-# 2026-12-10 10:21:57 (48 current keys)
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%E9%98%BF%E8%81%94%E9%85%8B_121008002%20t.me%2Frjsxrd
+# 2026-12-11 05:49:17 (47 current keys)
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%B8%F0%9F%87%B0%20%5BHY%5D%20%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D0%BA%D0%B8%D1%8F%20%2310011%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%E9%98%BF%E8%81%94%E9%85%8B_121104005%20t.me%2Frjsxrd
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.216:443?sni=fi2.nihaoschool.space&fp=firefox#%F0%9F%87%B6%F0%9F%87%A6%20%5BHY%5D%20%D0%9A%D0%B0%D1%82%D0%B0%D1%80%20%239600%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi2.nihaoschool.space:443?alpn=h3&fp=chrome&sni=fi2.nihaoschool.space#%F0%9F%87%B9%F0%9F%87%AD%20%5BHY%5D%20%D0%A2%D0%B0%D0%B8%D0%BB%D0%B0%D0%BD%D0%B4%20%239604%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.236:443?sni=fi1.nihaoschool.space&fp=firefox#%F0%9F%87%A7%F0%9F%87%A6%20%5BHY%5D%20%D0%91%D0%BE%D1%81%D0%BD%D0%B8%D1%8F%20%239601%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443?sni=fi3.nihaoschool.space&fp=firefox&alpn=h3#%F0%9F%87%A8%F0%9F%87%AD%20%5BHY%5D%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F%20%239603%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@fenko.roytg.com:443?alpn=h3&fp=randomized&sni=fenko.roytg.com#%F0%9F%87%BA%F0%9F%87%B8%20%5BHY%5D%20%D0%A1%D0%A8%D0%90%20%239605%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+hysteria2://e5100f88-397d-438e-9416-6aff457ff754@178.249.68.114:443?sni=node2.transvideoshub.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+hysteria2://e5100f88-397d-438e-9416-6aff457ff754@178.249.68.114:443?sni=node2.transvideoshub.com&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+hysteria2://e5100f88-397d-438e-9416-6aff457ff754@node2.transvideoshub.com:443?alpn=h3&sni=node2.transvideoshub.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+hysteria2://e5100f88-397d-438e-9416-6aff457ff754@node2.transvideoshub.com:443?sni=node2.transvideoshub.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@78.159.250.204:8444?sni=o1.origincache.net&fp=firefox&alpn=h3#LTE/5G Все операторы 🇪🇺%20t.me%2Frjsxrd
 hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@151.236.114.252:8444?sni=o3.origincache.net&fp=firefox&alpn=h3#LTE/5G Все операторы 🇪🇺%20t.me%2Frjsxrd
 hysteria2://vpn_8347589144_51_41073278@95.85.229.144:8444?sni=cf.ymni.org&fp=firefox#%F0%9F%87%B8%F0%9F%87%B0%20%5BHY%5D%20%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D0%BA%D0%B8%D1%8F%20%238167%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
@@ -36,15 +46,4 @@ hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@37.18.14.174:8444?sni=o2.origin
 hysteria2://bf4a73fb-a07f-4e76-9d60-254347aebea1@201.58.184.209:443?sni=de.alderfield.apruxdomain.xyz&alpn=h3#%F0%9F%87%B7%F0%9F%87%B4%20%5BHY%5D%20%D0%A0%D1%83%D0%BC%D1%8B%D0%BD%D0%B8%D1%8F%20%23390%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.171:443?sni=media.embrofree.org#%F0%9F%87%AE%F0%9F%87%B9%20%5BHY%5D%20%D0%98%D1%82%D0%B0%D0%BB%D0%B8%D1%8F%20%236145%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 hysteria2://ff664ac3-e1e8-4d3a-aa47-b76b89a1930e@tk-006.xiaoxiaobujidao.xyz:443?sni=tk-006.xiaoxiaobujidao.xyz#%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%20%282%29%20t.me%2Frjsxrd
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%B8%F0%9F%87%B0%20%5BHY%5D%20%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D0%BA%D0%B8%D1%8F%20%238169%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://6a54be24-0e4a-4f5d-868e-770485188fb4@189.74.106.169:54183?sni=api.nevelport.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D%20t.me%2Frjsxrd
-hysteria2://93cd9d9c-5cb8-4377-8604-0c366d424282@131.123.42.245:443?sni=bg.santexsaratov.com&fp=firefox&alpn=h3#%F0%9F%87%B6%F0%9F%87%A6%20%5BHY%5D%20%D0%9A%D0%B0%D1%82%D0%B0%D1%80%20%237254%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://3354842e-8323-4ea1-88a9-e8c2e2c2427c@94.249.148.28:30443?sni=de.vitalbest.site&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@89.40.70.197:443?sni=big2.cf-data-sync.ru#%F0%9F%87%B9%F0%9F%87%BC%20%5BHY%5D%20%D0%A2%D0%B0%D0%B9%D0%B2%D0%B0%D0%BD%D1%8C%20%239911%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://3a18794c-de7c-40d9-81e0-ea05d17f0dd1@outh.yandex-cloud.org:54183?type=hysteria&security=tls&sni=outh.yandex-cloud.org&alpn=h3&fp=firefox&version=2#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D%20t.me%2Frjsxrd
-hysteria2://7bbb0269-25d3-4702-99c2-097506ae53c9@135.126.41.75:61945?sni=pl.stopurban.ru#%F0%9F%87%B5%F0%9F%87%B0%20%5BHY%5D%20%D0%9F%D0%B0%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%20%239871%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@45.139.24.119:25443?sni=hy2.u-xo.ru#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B%2ACIDR%5D%20t.me%2Frjsxrd
-hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443/?sni=hy2.u-xo.ru#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B%2ACIDR%5D%20t.me%2Frjsxrd
-hysteria2://ed27e986-9002-4e0a-aa2a-4e278afa4ebc@84.32.54.215:443?sni=hy-us-102-154.w-mebel.pro#%F0%9F%87%AB%F0%9F%87%AE%20%5BHY%5D%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%239853%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
-hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@135.126.63.155:443?sni=berlin.stopurban.ru#%F0%9F%87%B8%F0%9F%87%AC%20%5BHY%5D%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%239944%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 
