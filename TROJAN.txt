@@ -1,4 +1,7 @@
-# 2026-12-14 13:57:38 (11 current keys)
+# 2026-12-15 11:24:00 (14 current keys)
+trojan://bpb-trojan@russia.com:443?security=tls&sni=kargar001.pages.dev&fp=chrome&alpn=h3&type=ws&path=%2Ftr%3Fed%3D2560#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
+trojan://zhs000666@104.17.187.57:443?host=666-4sd.pages.dev&path=/%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
+trojan://zhs000666@172.66.0.118:443?host=666-4sd.pages.dev&insecure=0&path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 trojan://ecwAy_YmyuP6GpqkmJWWNsXbB6Rj_M69@80.66.65.203:8443?security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
 trojan://4FJnnW6xfHZ2bpQF9SdMuD7z4v1zwsMA@rowan.ghostuslugi.de:443?type=tcp&security=tls&sni=rowan.ghostuslugi.de&fp=chrome&alpn=http/1.1#LTE/5G Все операторы 🇪🇺%20t.me%2Frjsxrd
 trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.45.6:443?security=tls&sni=support.nathaya.web.id&fp=&type=ws&path=/trojan-ws&host=id2.nathaya.web.id#%F0%9F%8C%80%20CYBERPORTAL%20%7C%20White%20Keys%20%23430%20t.me%2Frjsxrd
