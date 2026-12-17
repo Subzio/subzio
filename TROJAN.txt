@@ -1,4 +1,4 @@
-# 2026-12-16 17:09:49 (11 current keys)
+# 2026-12-17 00:01:04 (9 current keys)
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8_%E7%BE%8E%E5%9B%BD%20%2814%29%20t.me%2Frjsxrd
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?security=tls&sni=t21.emnode.top&type=tcp&fp=firefox&allowInsecure=0#%F0%9F%87%B8%F0%9F%87%AC%20%5BTR%5D%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%23697%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@base2.enclave-cloud.com:8001?type=tcp&security=reality&sni=static.anmbl.com&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&fp=chrome#LTE/5G Beeline MegafonYota Tele2 🇪🇺%20t.me%2Frjsxrd
@@ -8,6 +8,4 @@ trojan://bpb-trojan@russia.com:443?security=tls&sni=kargar001.pages.dev&fp=chrom
 trojan://zhs000666@104.17.187.57:443?host=666-4sd.pages.dev&path=/%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 trojan://zhs000666@172.66.0.118:443?host=666-4sd.pages.dev&insecure=0&path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 trojan://ecwAy_YmyuP6GpqkmJWWNsXbB6Rj_M69@80.66.65.203:8443?security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
-trojan://4FJnnW6xfHZ2bpQF9SdMuD7z4v1zwsMA@rowan.ghostuslugi.de:443?type=tcp&security=tls&sni=rowan.ghostuslugi.de&fp=chrome&alpn=http/1.1#LTE/5G Все операторы 🇪🇺%20t.me%2Frjsxrd
-trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.45.6:443?security=tls&sni=support.nathaya.web.id&fp=&type=ws&path=/trojan-ws&host=id2.nathaya.web.id#%F0%9F%8C%80%20CYBERPORTAL%20%7C%20White%20Keys%20%23430%20t.me%2Frjsxrd
 
