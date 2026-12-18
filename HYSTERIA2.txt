@@ -1,5 +1,5 @@
-# 2026-12-17 23:36:24 (15 current keys)
-hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?security=tls&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%F0%9F%95%8A%E2%99%A5%EF%B8%8F%F0%9F%8F%B4%20%2313%20t.me%2Frjsxrd
+# 2026-12-18 05:15:31 (15 current keys)
+hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?security=tls&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%F0%9F%95%8A%E2%99%A5%EF%B8%8F%F0%9F%8F%B4%20%233%20t.me%2Frjsxrd
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#Netherlands 🇳🇱%20t.me%2Frjsxrd
 hysteria2://NS7FURzCx_K7nfa50vG69q3qEUjgj5jy@143.246.139.172:7272?sni=italyannkkk.lahey.one#%F0%9F%87%A8%F0%9F%87%B1%20%5BHY%5D%20%D0%A7%D0%B8%D0%BB%D0%B8%20%233538%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 hysteria2://4em6pSwp8V1an8JsuUmK@161.33.40.150:8443/?sni=jp2v4.derekhuang.dpdns.org#%F0%9F%87%B9%F0%9F%87%B7%20%5BHY%5D%20%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F%20%237007%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
