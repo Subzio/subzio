@@ -1,4 +1,8 @@
-# 2026-12-18 23:40:36 (19 current keys)
+# 2026-12-19 05:04:16 (23 current keys)
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@50.7.192.100:443?security=tls&insecure=0&sni=cdn.cloudapp.info#%F0%9F%87%B3%F0%9F%87%B1%F0%9F%95%8A%E2%99%A5%EF%B8%8F%F0%9F%8F%B4%20%2310%20t.me%2Frjsxrd
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?security=tls&insecure=0&sni=cdn.cloudapp.info#%F0%9F%87%B3%F0%9F%87%B1%F0%9F%95%8A%E2%99%A5%EF%B8%8F%F0%9F%8F%B4%20%2311%20t.me%2Frjsxrd
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%F0%9F%8C%80%20CYBERPORTAL%20%7C%20White%20Keys%20%23608%20t.me%2Frjsxrd
+hysteria2://1a0cb00d-d5fd-4df3-8529-c11937488ca7@edge.rivenelo.top:54183/?sni=edge.rivenelo.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
 hysteria2://b332ac2f-9cf4-43ca-ad57-191c52b8ca5f@158.160.143.248:7777?sni=wl2.axiomahub.win&fp=firefox&alpn=h3#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20%5B%2ACIDR%5D%20YA
 hysteria2://NS7FURzCx_K7nfa50vG69q3qEUjgj5jy@143.246.139.172:7272?sni=italyannkkk.lahey.one#%F0%9F%87%A8%F0%9F%87%B1%20%5BHY%5D%20%D0%A7%D0%B8%D0%BB%D0%B8%20%233538%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?security=tls&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%F0%9F%95%8A%E2%99%A5%EF%B8%8F%F0%9F%8F%B4%20%233%20t.me%2Frjsxrd
